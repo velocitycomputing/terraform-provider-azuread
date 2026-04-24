@@ -20,6 +20,7 @@ const (
 	GroupResourceBehaviorOptionCalendarMemberReadOnly                   = "CalendarMemberReadOnly"
 	GroupResourceBehaviorOptionConnectorsDisabled                       = "ConnectorsDisabled"
 	GroupResourceBehaviorOptionHideGroupInOutlook                       = "HideGroupInOutlook"
+	GroupResourceBehaviorOptionProvisionSiteOnDemand                    = "ProvisionSiteOnDemand"
 	GroupResourceBehaviorOptionSkipExchangeInstantOn                    = "SkipExchangeInstantOn"
 	GroupResourceBehaviorOptionSubscribeMembersToCalendarEventsDisabled = "SubscribeMembersToCalendarEventsDisabled"
 	GroupResourceBehaviorOptionSubscribeNewGroupMembers                 = "SubscribeNewGroupMembers"
@@ -31,6 +32,7 @@ var possibleValuesForGroupResourceBehaviorOptions = []string{
 	GroupResourceBehaviorOptionCalendarMemberReadOnly,
 	GroupResourceBehaviorOptionConnectorsDisabled,
 	GroupResourceBehaviorOptionHideGroupInOutlook,
+	GroupResourceBehaviorOptionProvisionSiteOnDemand,
 	GroupResourceBehaviorOptionSkipExchangeInstantOn,
 	GroupResourceBehaviorOptionSubscribeMembersToCalendarEventsDisabled,
 	GroupResourceBehaviorOptionSubscribeNewGroupMembers,
